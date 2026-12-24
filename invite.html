@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Roster invitation | FIFOKIT</title>
+  <link rel="stylesheet" href="/style.css" />
+  <style>
+    [hidden] { display: none !important; }
+    .invite-note { margin-top: 20px; }
+    .invite-link { overflow-wrap: anywhere; user-select: all; margin-top: 12px; }
+  </style>
+  <script src="/invite.js" defer></script>
+</head>
+<body data-invite-page="landing">
+  <main class="app-fallback-page">
+    <section class="app-fallback-card">
+      <a href="/" class="logo">FIFO<span>KIT</span></a>
+      <p class="app-promo-eyebrow">Roster sharing</p>
+      <h1>Roster invitation</h1>
+      <p id="invite-message" role="status">Checking the invitation link...</p>
+      <div class="app-fallback-actions">
+        <a id="open-invitation" class="primary-btn" hidden>Open FIFOKIT</a>
+      </div>
+      <p id="invite-help" class="invite-note" hidden></p>
+      <p id="invite-link" class="invite-link" hidden></p>
+      <noscript><p class="invite-note">Reopen this invitation in a browser with JavaScript enabled.</p></noscript>
+    </section>
+  </main>
+</body>
+</html>
