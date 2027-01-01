@@ -2054,22 +2054,22 @@ a {
 }
 .app-showcase-images {
   position: relative;
-  height: 540px;
+  height: 390px;
   min-width: 0;
 }
 .app-phone {
   position: absolute;
   display: block;
-  width: clamp(155px, 19vw, 255px);
+  width: 165px;
   height: auto;
-  max-height: 510px;
+  max-height: none;
   object-fit: contain;
-  border: 5px solid #303030;
-  border-radius: 25px;
-  box-shadow: 0 20px 45px rgba(0, 0, 0, .45);
+  border: 4px solid #303030;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, .4);
 }
-.app-phone-back { left: 15%; top: 4%; }
-.app-phone-front { left: 43%; top: 12%; }
+.app-phone-back { left: 22%; top: 0; }
+.app-phone-front { left: 46%; top: 25px; }
 .app-showcase-content h2 {
   font-family: 'Oswald', sans-serif;
   font-size: clamp(36px, 4vw, 58px);
@@ -2097,15 +2097,15 @@ a {
     padding: 48px 24px;
     margin: 20px;
   }
-  .app-showcase-images { height: 440px; max-width: 500px; width: 100%; margin: auto; }
-  .app-phone { width: 205px; max-height: 420px; }
-  .app-phone-back { left: 18%; top: 0; }
-  .app-phone-front { left: 43%; top: 8%; }
+  .app-showcase-images { height: 330px; max-width: 500px; width: 100%; margin: auto; }
+  .app-phone { width: 140px; }
+  .app-phone-back { left: 24%; top: 0; }
+  .app-phone-front { left: 48%; top: 20px; }
 }
 @media (max-width: 480px) {
-  .app-showcase-images { height: 330px; }
-  .app-phone { width: 150px; max-height: 320px; border-width: 4px; border-radius: 18px; }
-  .app-phone-back { left: 10%; top: 0; }
-  .app-phone-front { left: 42%; top: 6%; }
+  .app-showcase-images { height: 285px; }
+  .app-phone { width: 115px; border-width: 3px; border-radius: 16px; }
+  .app-phone-back { left: 20%; top: 0; }
+  .app-phone-front { left: 44%; top: 16px; }
   .app-store-links { align-items: flex-start; flex-direction: column; }
 }
